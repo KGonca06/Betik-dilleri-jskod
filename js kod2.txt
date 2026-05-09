@@ -1,0 +1,72 @@
+a=['hurlika','gonca','nasiba','gulsenem']
+for (let i=0; i<a.length;i++){
+console.log(a[i]);
+alert(i);
+}
+
+
+
+var x="hurlika"
+function abc(parametre){
+abc(x)
+
+
+console.log(x[i]);
+
+
+ 
+
+
+-----------------------------------------------------------------------------
+
+x=prompt('isim yaz');                                çalışan kod
+if (x=='gulsenem') {
+str=''
+  for( let i=0;i<x.length;i++){
+  str=x[i]
+alert(str);
+}
+} else if (x=='hurlika') {
+ 
+slg=''
+  for(i=0;i<x.length;i++){
+        slg=slg+x[i]
+        alert(slg);
+
+}} 
+else {
+  alert('yanlış isim girildi')
+}
+------------------------------------------------------------------------------------------
+
+x=prompt('isim yaz');
+if (x=='gulsenem') {
+str=''
+  for( let i=0;i<x.length;i++){
+  str=x[i]
+alert(str);
+}
+} else if (x=='hurlika') {
+ 
+for(let i=x.length;i>0;i--){
+let abc=''
+
+ for(let j=0;j<i;i++){
+abc+=text[j];
+alert(abc);
+
+}} }
+else {
+  alert('yanlış isim girildi')
+}
+---------------------------------------------
+
+text='hurlika'
+for(let i=x.length;i>0;i--){
+let abc=''
+
+ for(let j=0;j<i;i++){
+abc=abc+text[j];
+alert(abc);
+}}
+
